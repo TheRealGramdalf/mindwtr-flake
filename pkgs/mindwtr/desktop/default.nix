@@ -68,6 +68,7 @@ in
       gappsWrapperArgs+=(
         # gsettings & gdbus are needed for theme detection
         --prefix PATH : "${lib.makeBinPath [glib xdg-utils desktop-file-utils]}"
+        --set MINDWTR_SKIP_LINK_REGISTRATION 1
       )
     '';
 
